@@ -15,3 +15,6 @@ KeyGenX is a modern password generator that creates strong, random passwords wit
 # 🛡️ Generate. Secure. Protect.
 
 Built for simplicity, security, and a modern cybersecurity experience.
+
+<img width="1920" height="1080" alt="Screenshot 2026-11-28 115846" src="https://github.com/user-attachments/assets/e32eb3a5-8359-4d37-96dd-d458beee4ae9" />
+
